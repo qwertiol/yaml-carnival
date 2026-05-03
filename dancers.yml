@@ -1,0 +1,90 @@
+dancers:
+  - name: "Анна Иванова"
+    style: "Бальные танцы"
+    age: 25
+    experience: 10
+    country: "Россия"
+
+  - name: "Михаил Петров"
+    style: "Хип-хоп"
+    age: 22
+    experience: 5
+    country: "Россия"
+
+  - name: "Елена Соколова"
+    style: "Современные танцы"
+    age: 24
+    experience: 8
+    country: "Украина"
+
+  - name: "Дмитрий Волков"
+    style: "Брейк-данс"
+    age: 21
+    experience: 6
+    country: "Россия"
+
+  - name: "Мария Козлова"
+    style: "Латина"
+    age: 26
+    experience: 12
+    country: "Беларусь"
+
+  - name: "Алексей Новиков"
+    style: "Танго"
+    age: 30
+    experience: 15
+    country: "Россия"
+
+  - name: "Ольга Морозова"
+    style: "Фламенко"
+    age: 28
+    experience: 10
+    country: "Испания"
+
+  - name: "Сергей Лебедев"
+    style: "Джаз-модерн"
+    age: 27
+    experience: 9
+    country: "Россия"
+
+  - name: "Наталья Смирнова"
+    style: "Восточные танцы"
+    age: 29
+    experience: 11
+    country: "Египет"
+
+  - name: "Павел Козлов"
+    style: "Степ"
+    age: 32
+    experience: 18
+    country: "США"
+
+  - name: "Кристина Орлова"
+    style: "Контемпорари"
+    age: 23
+    experience: 7
+    country: "Россия"
+
+  - name: "Артем Васильев"
+    style: "Уличные танцы"
+    age: 25
+    experience: 8
+    country: "Россия"
+
+  - name: "Юлия Федорова"
+    style: "Балет"
+    age: 27
+    experience: 15
+    country: "Россия"
+
+  - name: "Игорь Морозов"
+    style: "Народные танцы"
+    age: 35
+    experience: 20
+    country: "Россия"
+
+  - name: "Татьяна Воробьева"
+    style: "Свинг"
+    age: 31
+    experience: 12
+    country: "Франция"
